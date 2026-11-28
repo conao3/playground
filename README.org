@@ -1,10 +1,10 @@
-#+title: playground
 #+author: conao3
 
-[[https://github.com/conao3/playground][https://raw.githubusercontent.com/conao3/files/master/blob/headers/png/playground.png]]
-
-[[https://github.com/conao3/playground/blob/master/LICENSE][https://img.shields.io/github/license/conao3/playground.svg?style=flat-square]]
-[[https://github.com/conao3/playground/releases][https://img.shields.io/github/tag/conao3/playground.svg?style=flat-square]]
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="playground: Conao's code scratch playground" width="880"></p>
+#+html: <p align="center"><strong>Conao's code scratch playground</strong></p>
+#+html: <p align="center"><a href="https://github.com/conao3/playground/actions/workflows/test.yml"><img src="https://github.com/conao3/playground/actions/workflows/test.yml/badge.svg?branch=master" alt="CI"></a> <a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/playground" alt="License"></a> <a href="https://github.com/conao3/playground/stargazers"><img src="https://img.shields.io/github/stars/conao3/playground?style=flat" alt="GitHub stars"></a></p>
+#+html: <p align="center"><a href="#overview">Overview</a> | <a href="#purpose">Purpose</a> | <a href="#license">License</a></p>
+#+html: <h1>playground</h1>
 
 * Overview
 
